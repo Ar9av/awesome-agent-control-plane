@@ -48,6 +48,7 @@ This list is organized around that lifecycle rather than around any single vendo
 - **[Portkey AI Gateway](https://github.com/portkey-ai/gateway)** - An AI gateway with integrated guardrails, routing across 1,600+ LLMs behind a single API.
 - **[Kong](https://github.com/Kong/kong)** - The API gateway's AI Gateway plugin extends Kong's existing traffic-control and auth model to LLM and agent traffic.
 - **[Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/)** - A managed gateway in front of any LLM provider, adding caching, rate limiting, and logging for agent/LLM traffic.
+- **[OpenProxyAI](https://github.com/Rayyan-Oumlil/OpenProxyAI)** - An open-source, self-hosted OpenAI-compatible LLM gateway that restricts every request, fallbacks included, to models cleared for its data class, with policy blocks, an audit trail and an MCP gateway with tool pinning.
 
 ## 📦 Sandboxing & Isolation
 *Secure runtimes that contain what an agent can touch on the host system.*
