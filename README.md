@@ -33,6 +33,7 @@ This list is organized around that lifecycle rather than around any single vendo
 ## 🚧 Policy Enforcement & Runtime Control
 *The core control-plane layer: evaluating and blocking agent tool calls against policy before they execute.*
 
+- **[AIGov Core](https://github.com/AIGovDev/aigov-core)** - Rust evidence-led runtime with a reference smolagents adapter that authorizes registered tool calls before execution and checks signed evidence.
 - **[Prismor](https://github.com/PrismorSec/prismor)** - Self-hosted runtime control plane for AI coding agents. Hooks into Claude Code, Codex, and other agent SDKs to block dangerous commands, secret leaks, and prompt injection before they execute.
 - **[NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails)** - NVIDIA's toolkit for adding programmable rails to LLM-based apps, keeping agents on topic and enforcing safety policies.
 - **[Guardrails](https://github.com/guardrails-ai/guardrails)** - A Python framework for validating LLM inputs/outputs against structural and semantic rules.
