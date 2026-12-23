@@ -81,6 +81,7 @@ This list is organized around that lifecycle rather than around any single vendo
 
 - **[CVE Bench](https://github.com/uiuc-kang-lab/cve-bench)** - A benchmark evaluating an AI agent's ability to exploit real-world web application vulnerabilities.
 - **[DeepEval](https://github.com/confident-ai/deepeval)** - An LLM evaluation framework with test cases for hallucination, bias, and security-relevant failure modes.
+- **[NeoMundi Python SDK](https://github.com/neomundi-io/neomundi-python-sdk)** - Submits agent replies to a metered API for runtime evaluation and reports which signals were measured and which were unavailable.
 - **[PINT Benchmark](https://github.com/lakeraai/pint-benchmark)** - A benchmark for evaluating prompt injection detection systems.
 
 ## 🧩 Agent Frameworks (control-plane-adjacent)
